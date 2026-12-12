@@ -29,3 +29,7 @@ Panel login: in `.env` (mode 600, never commit).
 
 If the panel offers no DNS management without a hosting package, move the nameservers to a free DNS provider (e.g. Cloudflare) and add the same records there.
 After DNS works: repo Settings → Pages → tick "Enforce HTTPS".
+
+## 2026-12-12 temporary preview
+DNS not set yet, so the custom domain was removed: site is at https://lhr-present.github.io/begumyucesoy-site/
+When the DNS records above exist: re-add docs/CNAME (begumyucesoy.com), set the domain in repo Settings → Pages, then Enforce HTTPS.
