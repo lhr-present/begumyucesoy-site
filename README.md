@@ -13,3 +13,19 @@ Panel login: in `.env` (mode 600, never commit).
 1. Log in to hosting.com.tr panel → check Services: is there an active hosting package?
 2. If no hosting: buy a package there (or point DNS elsewhere), which creates the zone.
 3. Decide site content/structure, build, deploy.
+
+## Hosting decision 2026-12-12
+- Site source: `docs/` on `main` of github.com/lhr-present/begumyucesoy-site (public repo; free plan has no Pages for private repos).
+- GitHub Pages is on, custom domain `begumyucesoy.com` (docs/CNAME). Push to main = deploy.
+
+## DNS to add in hosting.com.tr panel (Alan adı → DNS yönetimi)
+| Type  | Name | Value |
+|-------|------|-------|
+| A     | @    | 185.199.108.153 |
+| A     | @    | 185.199.109.153 |
+| A     | @    | 185.199.110.153 |
+| A     | @    | 185.199.111.153 |
+| CNAME | www  | lhr-present.github.io |
+
+If the panel offers no DNS management without a hosting package, move the nameservers to a free DNS provider (e.g. Cloudflare) and add the same records there.
+After DNS works: repo Settings → Pages → tick "Enforce HTTPS".
